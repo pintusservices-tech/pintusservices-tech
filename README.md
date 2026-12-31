@@ -8,6 +8,7 @@
     <a href="https://www.producthunt.com/@isaacpintu"><img src="https://img.shields.io/badge/Product%20Hunt-@isaacpintu-da552f?style=for-the-badge" alt="Product Hunt" /></a>
     <a href="https://dev.to/isaacpintu"><img src="https://img.shields.io/badge/DEV.to-@isaacpintu-0a0a0a?style=for-the-badge" alt="DEV.to" /></a>
     <a href="https://www.linkedin.com/in/isaac-pintu/"><img src="https://img.shields.io/badge/LinkedIn-Isaac%20Pintu-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
+    <a href="https://x.com/Isaac_Pintu"><img src="https://img.shields.io/badge/X-@Isaac__Pintu-000000?style=for-the-badge&logo=x" alt="X @Isaac_Pintu" /></a>
   </p>
 </div>
 
